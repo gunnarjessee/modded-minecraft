@@ -1,0 +1,19 @@
+{
+  "itemGroup.toomanytasks": "TooManyTasks",
+  "block.toomanytasks.example_block": "Example Block",
+  "item.toomanytasks.example_item": "Example Item",
+
+  "toomanytasks.configuration.title": "TooManyTasks Configs",
+  "toomanytasks.configuration.section.toomanytasks.common.toml": "TooManyTasks Configs",
+  "toomanytasks.configuration.section.toomanytasks.common.toml.title": "TooManyTasks Configs",
+  "toomanytasks.configuration.items": "Item List",
+  "toomanytasks.configuration.logDirtBlock": "Log Dirt Block",
+  "toomanytasks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "toomanytasks.configuration.magicNumber": "Magic Number",
+
+  "gui.toomanytasks.todo_title": "Todo List",
+  "gui.toomanytasks.add": "Add",
+  "gui.toomanytasks.clear_completed": "Clear Completed",
+  "key.toomanytasks.open_todo": "Open Todo List",
+  "key.categories.toomanytasks": "TooManyTasks"
+}
